@@ -1,6 +1,6 @@
 context:
   name: adonisjs
-  version: "7.7.1"
+  version: "7.7.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@adonisjs/core/-/core-${{ version }}.tgz
-  sha256: fe6fc825d51f3dbb1279d589a08377c6038e63c171ee7dc5647d6b9d58ae5e4a
+  sha256: e16e4c8c2d5dc16dad1e432d74295c81e95ff8f20026e987444bc0f70136d5a7
 
 build:
   number: 0
